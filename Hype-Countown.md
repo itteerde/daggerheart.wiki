@@ -25,4 +25,22 @@ The book has 2/5 of the "Flow of the Game" cycle being asking and answering ques
 
 It has been stated that "GM, may I?" is good game design. In D&D it rarely works out that way (in combat!). So, why is that? I suspect it is because people are expected to to their average way above two game mechanical things per Turn, way more than double the number of players a Round, ... -- no way to further delay that, have to keep the game going.
 
-If your question however helps designing the fork ahead, and eventually a Duality Dice Roll, you might or might not be the one to do the Roll, resolves where the advancement goes ("advancing the story" being the main goal of all mechanics), there is plenty of justification to spend a small porting of the time it would take to go through the groups D&D ... rotation.
+If your question however helps designing the fork ahead, and eventually a Duality Dice Roll, you might or might not be the one to do the Roll, resolves where the advancement goes ("advancing the story" being the main goal of all mechanics), there is plenty of justification to spend a small porting of the time it would take to go through the group's D&D ... rotation.
+
+
+## Avoiding Fear
+*don't fear Fear*
+
+Even the Critical Role cast had a little difficulties to not "avoid rolling with fear". Don't fear creating Fear. Consider the risk of doing so more of a flag telling you that this is a story advancing move, so maybe something else should be done before (take a potion, more importantly allow others to do if they want), but once that is done, or nothing of the kind is to be done, embrace the advancement, Hope or Fear.
+
+The GM is expected to "Don't be a Dick", too, expected to use the Fear to create tension and story, maybe kill your character, but not to beat the players, win the game. So just roll the dice.
+
+
+## Spotlight Tracker
+
+
+
+
+## Spotlight Your Friends
+
+Not only is there Tag Team Rolls, which explicitly require the collaboration, it is also one of the answers, I think, about how to deal with the grey area of Movement. In Daggerheart you don't get "your turn", where you are expected to move almost always, so how do you move? Well, unless it is likely to fail, you just can, but when? Always, but only with reason. So why not try to do a Move that explicitly helps putting up your friends for success, an obvious joice for "a tank", getting in between the enemey and your friends being the default, but probably always a good mind set: wh
