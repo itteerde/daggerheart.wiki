@@ -46,3 +46,15 @@ I like Stress (and regret having protected a character in another game to well a
 Who did like Stamina in other systems might find parallels, too, the low number of Actions per encounter, low number in general, ... keeping it simple (where most older systems with stamina failed by having all the numbers go up linear or more).
 
 
+## Spotlight your Friends
+
+Without the Initiative rotation there is no need to "prepare your turn" (there never will be one). But one should of course (if not more so) think about options (the even more so because you can make a Move any time, there is no order to wait for your turn), maybe something that isn't a Move but invites others to make theirs? Sure, that is always a balancing act about not patronizing others, but friendly advice, especially with a new system, new style of play to figure out, ..., playtesting -- obvious in my book.
+
+I certainly intend to be looking out for options to support/ shine the Spotlight onto, instead of taking it, especially when it is not my character's expertise situation. Where I might have to balance not sabotaging the team to do non-Attack stuff in D&D (some GM was very irritated when one Rogue did recon in combat), here I have options to do nothing, have others have there expert Spotlight, support them, maybe even pay a Tag Team Roll with them.
+
+
+## Be the Hero
+
+If you have a good idea, if a scene is really your character's thing, take the Spotlight (just allow others to get in ther non-Move stuff), maybe for a sequence multiple times, some times obvious, the Rogue/Druid... (scout) having to do some things in sequence, some times just the time to shine (the Warrior in combat, there should be much less combat as a percentage of session time, even if there were more fights, they should be much shorter per fight), and make it the scene to remember your character by -- the GM will probably tell you if you really manage to overdo it.
+
+And the game is explicitly (not only in the Golden Rule) about ruling over rule. While it is still crunch in combat (there are systems with basically no numbers in combat [and there are some without any rules for combat, but are those really systems?]), it is not about maximizing/minimizing the numbers, and not about getting them right exactly. Armor puts them in only four buckets anyways. So do GM-may-I and try creating the anime scene when the narration seems to fit it. The GM should set the tone, generally, session specifically, for the scene (encounter). Try to follow their lead and if that lead calls for a hero -- be the hero.
