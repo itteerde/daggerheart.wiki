@@ -36,11 +36,13 @@ Even the Critical Role cast had a little difficulties to not "avoid rolling with
 The GM is expected to "Don't be a Dick", too, expected to use the Fear to create tension and story, maybe kill your character, but not to beat the players, win the game. So just roll the dice.
 
 
-## Spotlight Tracker
+## Stress
+*don't stress out over Stress*
+
+Stress is both another resource to spend (for some), and a buffer tension creating resource for the GM to bring the group gradually closer to existential threatend, as an alternative to directly attacking the HP.
+
+I like Stress (and regret having protected a character in another game to well against it) as a really setting appropriate "talking" resource. It tells you what you might want to RP around it right at the label. Your character gets stressed out before (as they run out of Stress to mark) their very body breaks down over further Stress.
+
+Who did like Stamina in other systems might find parallels, too, the low number of Actions per encounter, low number in general, ... keeping it simple (where most older systems with stamina failed by having all the numbers go up linear or more).
 
 
-
-
-## Spotlight Your Friends
-
-Not only is there Tag Team Rolls, which explicitly require the collaboration, it is also one of the answers, I think, about how to deal with the grey area of Movement. In Daggerheart you don't get "your turn", where you are expected to move almost always, so how do you move? Well, unless it is likely to fail, you just can, but when? Always, but only with reason. So why not try to do a Move that explicitly helps putting up your friends for success, an obvious joice for "a tank", getting in between the enemey and your friends being the default, but probably always a good mind set: wh
