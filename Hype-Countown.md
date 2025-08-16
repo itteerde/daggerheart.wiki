@@ -77,8 +77,24 @@ I'd add that "most" is most story, most memorable experience, most interesting s
 
 
 ## I have five Attacks now!
-*no you have non, but you may offer making one Move*
+*no you have none, but you may offer making one Move*
+*not attacking Fighter, Valkyrie's eight Eldritch Blasts while Concentration on infinite damage AoE is clearly worse*
 
 See, Action Economy. This is really important! Daggerheart is, I am sad to say, still a strongly "power" increasing game, but it is not an optimizer's game.
 
 While the internet (when did we stop calling the world wide web by its name?) will readily present you with immortal "builds" already, for once, you don't even have "my turn", so no you, don't get your optimizer's dream realized, but more importantly, the game is not designed to be robust against being broken. The main "balance" is action economy, the 2nd the damage threshhold buckets, and beyond that it is all about a very strong version of the "Golden Rule" and "Don't be a Dick!". Really, don't. See above, play the RP in RPG and lowercase the gamy G as much as feasible. The system is providing language and framework, not the game to beat.
+
+
+## Tell The Story
+
+> You are an equal partner in telling the story alongside everyone else at the table. The GM presents opportunities and challenges for the party along the way, but they are not the sole author of the fiction you’re exploring together. Daggerheart is a collaborative game where everyone is responsible for bringing the tone, feel, and themes they’re interested in to the group. If you have an idea for a description or a detail to add, feel free to offer it to the table. If you want a specific emotional arc to be a part of your story, talk to your GM about finding opportunities to include it, and seize those opportunities when they show up. When you reach these moments in the story, take the time to showcase the emotions driving your character forward and the desires spurring their actions.
+> 
+> Your role as a player in Daggerheart is to guide your character along the best story arc you can, not necessarily to always make the most tactical or strategic moves. Think about what you’re interested in saying thematically with the narrative, and let that be expressed through your character.
+
+
+## Make Every Roll Important
+*I tried to write that, but then I found it within the book (I was writing for both Player and GM, think theirs, addressing the GM, fits both well enough, too)*
+
+> Action rolls in Daggerheart describe and resolve a moment within a story; these moments might be as short as a splitsecond dodge, as long as a full exchange of blows in combat, or an entire montage of chasing leads over the course of an evening.
+> 
+> Because the GM can choose to make a move in response to a player’s failed roll or a result with Fear, and since every roll generates Hope or Fear, only ask the players to roll during meaningful moments to ensure that every roll contributes to the story. Daggerheart is designed for cinematic play— when you provide information freely and allow characters to succeed at tasks in line with their skills, the moments where characters do roll carry more risk and weight. Failures should create heartbreaking complications or unexpected challenges, while successes should feel like soaring triumphs!
