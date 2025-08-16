@@ -43,7 +43,7 @@ Stress is both another resource to spend (for some), and a buffer tension creati
 
 I like Stress (and regret having protected a character in another game to well against it) as a really setting appropriate "talking" resource. It tells you what you might want to RP around it right at the label. Your character gets stressed out before (as they run out of Stress to mark) their very body breaks down over further Stress.
 
-Who did like Stamina in other systems might find parallels, too, the low number of Actions per encounter, low number in general, ... keeping it simple (where most older systems with stamina failed by having all the numbers go up linear or more).
+Who did like Stamina in other systems might find parallels, too, the low number of Actions per encounter, low number in general, ... keeping it simple (where most older systems with stamina failed by having all the numbers go up linear or more, and in action economy).
 
 
 ## Spotlight your Friends
@@ -58,3 +58,10 @@ I certainly intend to be looking out for options to support/ shine the Spotlight
 If you have a good idea, if a scene is really your character's thing, take the Spotlight (just allow others to get in ther non-Move stuff), maybe for a sequence multiple times, some times obvious, the Rogue/Druid... (scout) having to do some things in sequence, some times just the time to shine (the Warrior in combat, there should be much less combat as a percentage of session time, even if there were more fights, they should be much shorter per fight), and make it the scene to remember your character by -- the GM will probably tell you if you really manage to overdo it.
 
 And the game is explicitly (not only in the Golden Rule) about ruling over rule. While it is still crunch in combat (there are systems with basically no numbers in combat [and there are some without any rules for combat, but are those really systems?]), it is not about maximizing/minimizing the numbers, and not about getting them right exactly. Armor puts them in only four buckets anyways. So do GM-may-I and try creating the anime scene when the narration seems to fit it. The GM should set the tone, generally, session specifically, for the scene (encounter). Try to follow their lead and if that lead calls for a hero -- be the hero.
+
+
+## Embrace Danger
+
+> The life of an adventurer is a dangerous one, often filled with treacherous paths, monstrous threats, and powerful foes. Along the way, you’ll face difficult choices and life-threatening peril. It’s important as adventurers to embrace this danger as part of the game. Playing it safe, not taking risks, and overthinking a plan can often slow the game to a halt. 
+
+Don’t be afraid to leap in headfirst and think like a storyteller, asking what the hero of a novel or a TV show would do here? Think about not only what choice might be obvious, but what story could be most interesting, or how your character might approach the situation differently because of their background. Remember that you are not your character and that it’s okay to put them into harm’s way, push them to their limits, and take big risks if it’s right for the story. Their trials and their failures are not yours. We might always want to win, but players win by collaborating on a compelling narrative, not by having successful dice rolls every time.
