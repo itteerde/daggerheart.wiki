@@ -1,4 +1,5 @@
 ## Action Economy
+*and Forks*
 
 D&D suffers from serious Action economy problems. And that is not just a high level thing. Some characters have to resolve five mechanical events per Turn plus Reaction and Concentration (that might be resolving two things per enemy in the AoE). That is terrible. Every player charcter (PC) is expected to do something every single Round (in combat, D&D from this economy alone becomes a skirmish game simulator), usually 2+ things to resolve, an average Round easily 3+ times number of players, getting through one Round rarely taking less than 15min, an hour quite reasonable.
 
