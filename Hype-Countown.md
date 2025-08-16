@@ -17,3 +17,12 @@ D&D starts deadly, the low level/ level 1 meat grinder, being a common community
 Daggerheart has one or no Moves happening before the GM can (well, he always can, it is explicitly a Golden Rule game!) take his turn, make a GM Move/ Adversary Move, and tell the story the encounter is supposed to be telling, without having to add all kinds of insurances to the enemy. The damage the Adversary can take in that one swing is limited, too, as Armor works, if it has 5 HP, it will not go down without having its turn.
 
 Don't try to "do the math". Daggerheart isn't designed for it. It is not "balanced" in that way. The main balancing is the Action Economy, that guarantees some level of story telling spaces without having the GM to try hard to keep that viable (all the legendary resistances, immunities, ... D&D needs to do it). Just don't try to be the dick, join the GM in telling the story instead.
+
+
+## Ask Questions
+
+The book has 2/5 of the "Flow of the Game" cycle being asking and answering questions. While there is a risk of "analysis paralysis" in there, that isn't rectified by Initiative in D&D anyways. With not doing something being the default (only one player makes a Move) it is okay to not have something to contribute all the time, if getting lost, recall asking questions is 2/5 of the game cycle per the authors (2/4 really as one step is "Repeat the Cycle", they might be overstating it to make the case).
+
+It has been stated that "GM, may I?" is good game design. In D&D it rarely works out that way (in combat!). So, why is that? I suspect it is because people are expected to to their average way above two game mechanical things per Turn, way more than double the number of players a Round, ... -- no way to further delay that, have to keep the game going.
+
+If your question however helps designing the fork ahead, and eventually a Duality Dice Roll, you might or might not be the one to do the Roll, resolves where the advancement goes ("advancing the story" being the main goal of all mechanics), there is plenty of justification to spend a small porting of the time it would take to go through the groups D&D ... rotation.
