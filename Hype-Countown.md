@@ -65,3 +65,20 @@ And the game is explicitly (not only in the Golden Rule) about ruling over rule.
 > The life of an adventurer is a dangerous one, often filled with treacherous paths, monstrous threats, and powerful foes. Along the way, you’ll face difficult choices and life-threatening peril. It’s important as adventurers to embrace this danger as part of the game. Playing it safe, not taking risks, and overthinking a plan can often slow the game to a halt. 
 > 
 > Don’t be afraid to leap in headfirst and think like a storyteller, asking what the hero of a novel or a TV show would do here? Think about not only what choice might be obvious, but what story could be most interesting, or how your character might approach the situation differently because of their background. Remember that you are not your character and that it’s okay to put them into harm’s way, push them to their limits, and take big risks if it’s right for the story. Their trials and their failures are not yours. We might always want to win, but players win by collaborating on a compelling narrative, not by having successful dice rolls every time.
+
+
+## Use Your Resources
+
+> Player characters in Daggerheart have access to many resources that help them in their heroic journey. Chief among them is Hope, a resource that frequently comes and goes over the course of a session. You’ll gain a Hope roughly every other time you make an action roll, so you’re encouraged to spend it on Hope Features, to Help an Ally, to Utilize an Experience, to initiate a Tag Team Roll, and to use other features and abilities that cost Hope.
+> 
+> Stress, Hit Points, and Armor are your most essential other resources. They interact in varying ways that you can manipulate and optimize with domain abilities, ancestry features, class features, and more. For players excited about the crunch of interacting mechanics, look to those resources and think about how to manage them to get the most out of your character.
+
+I'd add that "most" is most story, most memorable experience, most interesting story advancement, though most damage might be there to, especially when it is clutch instead of having the TPK.
+
+
+## I have five Attacks now!
+*no you have non, but you may offer making one Move*
+
+See, Action Economy. This is really important! Daggerheart is, I am sad to say, still a strongly "power" increasing game, but it is not an optimizer's game.
+
+While the internet (when did we stop calling the world wide web by its name?) will readily present you with immortal "builds" already, for once, you don't even have "my turn", so no you, don't get your optimizer's dream realized, but more importantly, the game is not designed to be robust against being broken. The main "balance" is action economy, the 2nd the damage threshhold buckets, and beyond that it is all about a very strong version of the "Golden Rule" and "Don't be a Dick!". Really, don't. See above, play the RP in RPG and lowercase the gamy G as much as feasible. The system is providing language and framework, not the game to beat.
